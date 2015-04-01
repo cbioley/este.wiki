@@ -1,4 +1,4 @@
-#Recommended Sublime Text 3 packages
+##Packages
 * [All Autocomplete](https://github.com/alienhard/SublimeAllAutocomplete)
 * [AutoFileName](https://github.com/BoundInCode/AutoFileName)
 * [Babel](https://github.com/babel/babel-sublime)
