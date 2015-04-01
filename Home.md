@@ -1,14 +1,4 @@
 # Welcome to the este wiki!
 
-## Recommended Sublime Text 3 packages: 
-* [All Autocomplete](https://github.com/alienhard/SublimeAllAutocomplete)
-* [AutoFileName](https://github.com/BoundInCode/AutoFileName)
-* [Babel](https://github.com/babel/babel-sublime)
-* [ESLint](https://github.com/roadhump/SublimeLinter-eslint)
-* [Focus File On Sidebar](https://github.com/miguelgraz/FocusFileOnSidebar)
-* [Git](https://github.com/kemayo/sublime-text-git)
-* [React](https://github.com/reactjs/sublime-react) (if you don't use ES6 classes and Babel)
-* [Sidebar Enhancements](https://github.com/titoBouzout/SideBarEnhancements)
-* [Stylus](https://github.com/billymoon/Stylus)
-
-> **Installation**: Bring up the `Command Palette` -> `Package Control: Install Package` -> type the name.
+* [Recommended React Components](https://github.com/steida/este/wiki/Recommended-React-Components)
+* [Recommended Sublime Text 3 Packages](https://github.com/steida/este/wiki/Recommended-Sublime-Text-3-Packages)
