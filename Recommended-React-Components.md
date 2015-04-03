@@ -4,8 +4,8 @@
 * http://facebook.github.io/fixed-data-table/
 * https://github.com/dataminr/react-components
 * https://github.com/davidtheclark/react-aria-menubutton
-* https://github.com/cezary/react-progress
-* http://cezarywojtkowski.com/react-loading/
+* https://github.com/cezary/react-progress (Youtube style slim progress bar for React)
+* https://github.com/yuanyan/halogen (Loaders)
 
 To consider. Feel free to add yours.
 * https://github.com/KyleAMathews/typography.js
