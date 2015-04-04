@@ -2,6 +2,7 @@
 * [All Autocomplete](https://github.com/alienhard/SublimeAllAutocomplete)
 * [AutoFileName](https://github.com/BoundInCode/AutoFileName)
 * [Babel](https://github.com/babel/babel-sublime)
+* [EditorConfig](https://github.com/sindresorhus/editorconfig-sublime)
 * [ESLint](https://github.com/roadhump/SublimeLinter-eslint)
 * [Focus File On Sidebar](https://github.com/miguelgraz/FocusFileOnSidebar)
 * [Git](https://github.com/kemayo/sublime-text-git)
