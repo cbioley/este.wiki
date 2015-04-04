@@ -14,6 +14,7 @@
 Bring up the `Command Palette` -> `Package Control: Install Package` -> type the name.
 
 ## Este.js recommented settings
+```
     {
 	"color_scheme": "Packages/Oceanic Next Color Scheme/Oceanic Next.tmTheme",
 	"draw_indent_guides": false,
@@ -32,3 +33,4 @@ Bring up the `Command Palette` -> `Package Control: Install Package` -> type the
 	"theme": "SoDaReloaded.sublime-theme",
 	"translate_tabs_to_spaces": true
     }
+```
