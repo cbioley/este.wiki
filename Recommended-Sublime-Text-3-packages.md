@@ -14,7 +14,7 @@
 Bring up the `Command Palette` -> `Package Control: Install Package` -> type the name.
 
 ## Este.js recommented settings
-```
+```js
     {
 	"color_scheme": "Packages/Oceanic Next Color Scheme/Oceanic Next.tmTheme",
 	"draw_indent_guides": false,
