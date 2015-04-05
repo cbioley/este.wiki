@@ -28,6 +28,7 @@ Bring up the `Command Palette` -> `Package Control: Install Package` -> type the
 	],
 	"line_numbers": false,
 	"margin": 18,
+        "rulers": [80],
 	"scroll_past_end": true,
 	"tab_size": 2,
 	"theme": "SoDaReloaded.sublime-theme",
