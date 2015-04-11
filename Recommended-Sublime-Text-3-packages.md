@@ -3,15 +3,29 @@
 * [AutoFileName](https://github.com/BoundInCode/AutoFileName)
 * [Babel](https://github.com/babel/babel-sublime)
 * [EditorConfig](https://github.com/sindresorhus/editorconfig-sublime)
-* [ESLint](https://github.com/roadhump/SublimeLinter-eslint)
 * [Focus File On Sidebar](https://github.com/miguelgraz/FocusFileOnSidebar)
 * [Git](https://github.com/kemayo/sublime-text-git)
-* [React](https://github.com/reactjs/sublime-react) (if you don't use ES6 classes and Babel)
 * [Sidebar Enhancements](https://github.com/titoBouzout/SideBarEnhancements)
 * [Stylus](https://github.com/billymoon/Stylus)
 
 ##Installation 
 Bring up the `Command Palette` -> `Package Control: Install Package` -> type the name.
+
+##How to setup the ESLint for ST3
+```
+npm install -g eslint
+npm install -g babel-eslint
+npm install -g eslint-plugin-react
+```
+
+In the ST3 `Command Palette`: 
+- install `SublimeLinter` and `SublimeLinter-contrib-eslint`
+- `SublimeLinter: Choose Lint Mode` -> `Background`
+
+It should look like this:
+![ST3 ESLint in actions](http://miksu.cz/d/sublime_eslint.png)
+
+more info [here](https://medium.com/@dan_abramov/lint-like-it-s-2015-6987d44c5b48)
 
 ##Recommended Settings
 ```js
