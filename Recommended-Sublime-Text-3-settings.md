@@ -49,3 +49,6 @@ more info [here](https://medium.com/@dan_abramov/lint-like-it-s-2015-6987d44c5b4
 	"translate_tabs_to_spaces": true
 }
 ```
+
+##Tips
+* [sublime-text-clipboard-history](http://wesbos.com/sublime-text-clipboard-history)
