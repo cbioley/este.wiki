@@ -4,3 +4,4 @@ Unsorted for now, feel free to add your own Este-like pattern.
 - All keys are alphabetically sorted (css, enums, props, actions, etc.).
 - Each top level key in initial state represents one app feature, app subdir with its actions, store, components.
 - All components are state-less and only top-down props passing is allowed.
+- Async actions with promisified value naming: login/loginError, save/saveError.
