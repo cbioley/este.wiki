@@ -1,3 +1,7 @@
+Google Closure Compiler is 2x faster than Uglify in standard mode. It also produces slightly smaller file - 102/365 compared to 103/380 (gzipped size, size).
+
+In case you love Java and are not afraid of depending on its runtime, you can safely give the below code a go!
+
 ```js
 var closureCompiler = require('gulp-closure-compiler');
  
