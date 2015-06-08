@@ -2,6 +2,10 @@ Google Closure Compiler is 2x faster than Uglify in standard mode. It also produ
 
 In case you love Java and are not afraid of depending on its runtime, you can safely give the below code a go!
 
+```
+npm install --save google-closure-compiler gulp-closure-compiler
+```
+
 ```js
 var closureCompiler = require('gulp-closure-compiler');
  
