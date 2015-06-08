@@ -5,3 +5,4 @@ Unsorted for now, feel free to add your own Este-like pattern.
 - All keys are alphabetically sorted (imports, css, enums, props, actions, etc.)
 - Each top level key in initial state represents one app feature, app subdir with its actions, store, components.
 - Async action uses promisified value. Naming: login/loginError, save/saveError.
+- Each action has a `pending` boolean property that's true when a promise in the given action is being resolved. Please do not access this value directly, use `pendingActions` cursor instead.
