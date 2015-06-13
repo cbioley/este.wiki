@@ -6,3 +6,6 @@ Unsorted for now, feel free to add your own Este-like pattern.
 - Each top level key in initial state represents one app feature, app subdir with its actions, store, components.
 - Async action uses promisified value. Naming: login/loginError, save/saveError.
 - Each action has a `pending` boolean property that's true when a promise in the given action is being resolved. Please do not access this value directly, use `pendingActions` cursor instead.
+
+Redirect on client side auth.
+https://gist.github.com/steida/e78d5667d3639c1bd9ef
