@@ -1,5 +1,6 @@
 * https://github.com/rackt/react-router
 * http://formatjs.io/
+* http://jedwatson.github.io/react-select/
 * http://instructure-react.github.io/library/
 * http://facebook.github.io/fixed-data-table/
 * https://github.com/dataminr/react-components
