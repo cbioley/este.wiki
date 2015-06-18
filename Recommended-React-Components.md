@@ -12,4 +12,5 @@
 To consider. Feel free to add yours.
 * https://github.com/KyleAMathews/typography.js
 * https://github.com/tajo/react-portal
-
+* https://github.com/StevenIseki/react-search
+* https://github.com/StevenIseki/react-table-view
