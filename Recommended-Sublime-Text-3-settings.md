@@ -8,6 +8,7 @@
 * [Sidebar Enhancements](https://github.com/titoBouzout/SideBarEnhancements)
 * [Stylus](https://github.com/billymoon/Stylus)
 * [Oceanic Next Color Scheme](https://github.com/voronianski/oceanic-next-color-scheme)
+* [SoDaReloaded](https://github.com/Miw0/sodareloaded-theme)
 
 ##Installation 
 Bring up the `Command Palette` -> `Package Control: Install Package` -> type the name.
