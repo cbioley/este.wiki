@@ -7,6 +7,7 @@
 * [Git](https://github.com/kemayo/sublime-text-git)
 * [Sidebar Enhancements](https://github.com/titoBouzout/SideBarEnhancements)
 * [Stylus](https://github.com/billymoon/Stylus)
+* [Oceanic Next Color Scheme](https://github.com/voronianski/oceanic-next-color-scheme)
 
 ##Installation 
 Bring up the `Command Palette` -> `Package Control: Install Package` -> type the name.
