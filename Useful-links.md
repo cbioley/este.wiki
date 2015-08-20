@@ -49,6 +49,9 @@ http://misko.hevery.com/2008/07/08/how-to-think-about-the-new-operator/
 Dependency Injection Myth: Reference Passing
 http://googletesting.blogspot.com/2008/10/dependency-injection-myth-reference.html
 
+Service Locator is an Anti-Pattern
+http://blog.ploeh.dk/2010/02/03/ServiceLocatorisanAnti-Pattern/
+
 Where Have all the “new” Operators Gone?
 http://misko.hevery.com/2008/09/10/where-have-all-the-new-operators-gone/
 
