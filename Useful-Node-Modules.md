@@ -1,0 +1,2 @@
+- https://github.com/michaelcontento/redux-storage
+- https://github.com/faassen/reselect
