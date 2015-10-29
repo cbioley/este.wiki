@@ -1,3 +1,2 @@
 - https://github.com/alucic/react-native-cheat-sheet
 - http://stanleycyang.github.io/technology/reactjs/native/ios/2015/10/04/react-native-tutorial-with-navigation-and-animation.html
-- https://medium.com/@chenglou/react-motion-and-animated-4b3edf671cba#.lew125amz
