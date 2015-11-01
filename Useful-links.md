@@ -2,9 +2,9 @@ Promises
 http://www.html5rocks.com/en/tutorials/es6/promises
 
 Functional
-https://github.com/DrBoolean/mostly-adequate-guide
-http://fr.umio.us/why-ramda/
-http://fr.umio.us/the-philosophy-of-ramda/
+- https://github.com/DrBoolean/mostly-adequate-guide
+- http://fr.umio.us/why-ramda/
+- http://fr.umio.us/the-philosophy-of-ramda/
 
 STREAM PROCESSING, EVENT SOURCING, REACTIVE, CEP… AND MAKING SENSE OF IT ALL
 http://blog.confluent.io/2015/01/29/making-sense-of-stream-processing/
