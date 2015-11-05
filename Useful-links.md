@@ -5,6 +5,7 @@ Functional
 - https://github.com/DrBoolean/mostly-adequate-guide
 - http://fr.umio.us/why-ramda/
 - http://fr.umio.us/the-philosophy-of-ramda/
+- http://redux.js.org/
 
 STREAM PROCESSING, EVENT SOURCING, REACTIVE, CEP… AND MAKING SENSE OF IT ALL
 http://blog.confluent.io/2015/01/29/making-sense-of-stream-processing/
