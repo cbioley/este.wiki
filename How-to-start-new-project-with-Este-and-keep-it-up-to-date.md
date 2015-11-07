@@ -33,7 +33,7 @@ git merge upstream/master # merge the upstream changes into it
 git push -u origin 
 ```
 
-Another possibility is to use `git rebase`, that way you will avoid having 2 merge commits (upstream/master -> branch -> master).
+Another possibility is to use `git rebase`. This has the advantage of keeping the Este code-base clean, by separating the framework commits from your own. Your own commits will always be on top, no mix ups with framework-related noise. Also, it'll avoid having 2 merge commits (upstream/master -> branch -> master).
 
 ## Pros
 - Easy to keep up to date with Este master, especially when performed in weekly intervals
