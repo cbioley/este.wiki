@@ -43,3 +43,9 @@ Another possibility is to use `git rebase`. This has the advantage of keeping th
 ## Cons
 - You will see commits of people outside of your team in the Repository history
 - Slightly bigger size of the repository (but who cares..?)
+
+## Pro-Tip: Fix conflicts only once using Git rerere
+When keeping up with the Este code-base, sometimes you may find yourself resolving the same merge-/rebase-conflicts over and over again, which can be tiresome. In that case Git-rerere may help you. Read up on it [here](https://medium.com/@porteneuve/fix-conflicts-only-once-with-git-rerere-7d116b2cec67) and enable it like so:
+`git config --global rerere.enabled 1`
+
+Just be aware, that when rerere is enabled, Git will learn and write those returning code-lines for you. If you always want total control over your merges, don't use it.
