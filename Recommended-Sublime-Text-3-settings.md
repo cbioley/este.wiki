@@ -1,11 +1,7 @@
 ##Packages
-* [All Autocomplete](https://github.com/alienhard/SublimeAllAutocomplete)
 * [AutoFileName](https://github.com/BoundInCode/AutoFileName)
 * [Babel](https://github.com/babel/babel-sublime)
 * [EditorConfig](https://github.com/sindresorhus/editorconfig-sublime)
-* [Focus File On Sidebar](https://github.com/miguelgraz/FocusFileOnSidebar)
-* [Git](https://github.com/kemayo/sublime-text-git)
-* [Sidebar Enhancements](https://github.com/titoBouzout/SideBarEnhancements)
 * [Stylus](https://github.com/billymoon/Stylus)
 * [Oceanic Next Color Scheme](https://github.com/voronianski/oceanic-next-color-scheme)
 * [SoDaReloaded](https://github.com/Miw0/sodareloaded-theme)
