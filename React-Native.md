@@ -1,4 +1,4 @@
-## OSX
+## iOS
 1. install Xcode
 2. register yourself as Apple developer
 3. read iOS Human Interface Guidelines
