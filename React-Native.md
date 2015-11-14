@@ -6,9 +6,13 @@
 
 ## To Read
 - http://www.mattzabriskie.com/blog/adventures-with-react-native
-- spring, decay animation explained https://code.facebook.com/posts/234067533455773/introducing-pop-the-animation-engine-behind-paper/
 
 ## Links
 - https://react.parts/native
 - https://github.com/alucic/react-native-cheat-sheet (how to add custom font etc.)
+
+## Graphics and Animation
+Check React Art, it's awesome. We can animate SVG easily via Animated. React Motion is pretty tricky.
+- http://browniefed.com/blog/2015/05/03/getting-react-art-running-on-react-native/
 - http://browniefed.com (animations)
+- spring, decay animation explained https://code.facebook.com/posts/234067533455773/introducing-pop-the-animation-engine-behind-paper/
