@@ -1,4 +1,11 @@
-- https://github.com/alucic/react-native-cheat-sheet
-- http://stanleycyang.github.io/technology/reactjs/native/ios/2015/10/04/react-native-tutorial-with-navigation-and-animation.html
+## iOS
+1. install Xcode
+2. register yourself as Apple developer
+3. read iOS Human Interface Guidelines
+4. check react-native UIExplorer example
+
+## To Read
 - http://www.mattzabriskie.com/blog/adventures-with-react-native
+- https://react.parts/native
+- https://github.com/alucic/react-native-cheat-sheet (how to add custom font etc.)
 - spring, decay animation explained https://code.facebook.com/posts/234067533455773/introducing-pop-the-animation-engine-behind-paper/
