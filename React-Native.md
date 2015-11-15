@@ -8,6 +8,7 @@
 - Exporting Your App for Testing (iOS, tvOS, watchOS)
 - http://facebook.github.io/react-native/docs/running-on-device-ios.html#content
 - http://hockeyapp.net - more powerfull than testflight
+- https://weluse.de/blog/react-native-deployment-with-fastlane.html
 
 ## To Read
 - http://www.mattzabriskie.com/blog/adventures-with-react-native
