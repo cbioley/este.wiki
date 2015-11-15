@@ -6,6 +6,7 @@
 
 ### How to deliver beta app to testers
 - Exporting Your App for Testing (iOS, tvOS, watchOS)
+- http://facebook.github.io/react-native/docs/running-on-device-ios.html#content
 - http://hockeyapp.net - more powerfull than testflight
 
 ## To Read
