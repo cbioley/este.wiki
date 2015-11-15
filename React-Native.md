@@ -4,6 +4,10 @@
 3. read iOS Human Interface Guidelines
 4. check react-native UIExplorer example
 
+### How to deliver beta app to testers
+- Exporting Your App for Testing (iOS, tvOS, watchOS)
+- http://hockeyapp.net - more powerfull than testflight
+
 ## To Read
 - http://www.mattzabriskie.com/blog/adventures-with-react-native
 
