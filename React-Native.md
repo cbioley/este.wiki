@@ -17,3 +17,6 @@ Check React Art, it's awesome. We can animate SVG easily via Animated. React Mot
 - http://browniefed.com/blog/2015/05/03/getting-react-art-running-on-react-native/
 - http://browniefed.com
 - spring, decay animation explained https://code.facebook.com/posts/234067533455773/introducing-pop-the-animation-engine-behind-paper/
+
+## Tips
+- Is animation super slow? Check simulator - debug - slow animation toggle ;)
