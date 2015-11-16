@@ -14,4 +14,5 @@ To consider. Feel free to add yours.
 * https://github.com/tajo/react-portal
 * https://github.com/StevenIseki/react-search
 * https://github.com/StevenIseki/react-table-view
+* https://github.com/react-toolbox/react-toolbox
 * https://github.com/callemall/material-ui (Reactified Google Material Design)
