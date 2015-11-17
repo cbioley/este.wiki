@@ -10,6 +10,13 @@
 - http://hockeyapp.net - more powerfull than testflight
 - https://weluse.de/blog/react-native-deployment-with-fastlane.html
 
+### Tips
+- To set development / production mode, open XCode product - scheme - edit scheme. It sets `process.env.NODE_ENV` as well. Remember to comment right jsCodeLocation in AppDelegate.m
+- To distribute app via HockeyApp, archive it with active scheme device set to Generic iOS device.
+- Every device has to be manually added to list of allowed devices, then app must be exported and deployed again.
+- Once `.ipa` file is generated, drag and drop it to HockeyApp.
+- For some reason, dead code removal for production must be disabled, otherwise tests broke build.
+
 ## To Read
 - http://www.mattzabriskie.com/blog/adventures-with-react-native
 
