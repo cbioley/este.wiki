@@ -1,6 +1,6 @@
-There are two options, each has different pros and cons:
-* [Download a copy of the repository, and initialize a new Git repository](#copying-and-discarding-history)
-* [Clone it, keep Este master as a remote and frequently merge upstream changes](#clone-the-este-repository-and-keep-it-as-remote)
+There are generally two options how to start a new project and keep it up to date:
+* [Download a copy of the repository](#copying-and-discarding-history)
+* [Clone the Este repository and keep it as a remote](#clone-the-este-repository-and-keep-it-as-remote)
 
 # Copying and discarding history
 Just download the repository as a ZIP archive, run `git init` and commit all the files in initial commit. Or clone it and delete the `.git` folder.
