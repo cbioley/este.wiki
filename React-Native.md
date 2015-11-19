@@ -25,6 +25,7 @@
 - https://react.parts/native
 - https://medium.com/@dabit3/adding-custom-fonts-to-react-native-b266b41bff7f
 - https://github.com/alucic/react-native-cheat-sheet (how to add custom font etc.)
+- https://medium.com/the-exponent-log/react-native-meets-async-functions-3e6f81111173#.u16t40jsg
 
 ## Graphics and Animation
 Check React Art, it's awesome. We can animate SVG easily via Animated. React Motion is pretty tricky.
