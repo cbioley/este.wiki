@@ -3,6 +3,7 @@ JavaScript books worth reading
 - https://leanpub.com/javascriptallongesix
 - https://github.com/DrBoolean/mostly-adequate-guide
 
+Others
 - http://www.html5rocks.com/en/tutorials/es6/promises
 - http://fr.umio.us/why-ramda/
 - http://fr.umio.us/the-philosophy-of-ramda/
