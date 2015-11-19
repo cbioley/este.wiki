@@ -1,8 +1,9 @@
-Promises
-http://www.html5rocks.com/en/tutorials/es6/promises
+JavaScript books worth reading
 
-Functional
+- https://leanpub.com/javascriptallongesix
 - https://github.com/DrBoolean/mostly-adequate-guide
+
+- http://www.html5rocks.com/en/tutorials/es6/promises
 - http://fr.umio.us/why-ramda/
 - http://fr.umio.us/the-philosophy-of-ramda/
 - http://redux.js.org/
