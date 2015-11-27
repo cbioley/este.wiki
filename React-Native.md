@@ -18,14 +18,16 @@
 - Once `.ipa` file is generated, drag and drop it to HockeyApp.
 - For some reason, dead code removal for production must be disabled, otherwise tests broke build.
 
-## To Read
-- http://www.mattzabriskie.com/blog/adventures-with-react-native
+## Flexbox
+- https://css-tricks.com/snippets/css/a-guide-to-flexbox
+- http://moduscreate.com/react-native-layout-system
 
 ## Links
 - https://react.parts/native
 - https://medium.com/@dabit3/adding-custom-fonts-to-react-native-b266b41bff7f
 - https://github.com/alucic/react-native-cheat-sheet (how to add custom font etc.)
 - https://medium.com/the-exponent-log/react-native-meets-async-functions-3e6f81111173#.u16t40jsg
+- http://www.mattzabriskie.com/blog/adventures-with-react-native
 
 ## Graphics and Animation
 Check React Art, it's awesome. We can animate SVG easily via Animated. React Motion is pretty tricky.
