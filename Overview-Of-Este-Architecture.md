@@ -59,4 +59,4 @@ common/auth
 
 `common/auth` is a standard Redux architecture, with its actions and reducers. The data structure is in `form.js`, based on `Record` from `immutable`.
 
-`browser/auth` contains the React components of the `auth` module. All actions and texts are passed in by props.
+`browser/auth` contains the React components of the `auth` module. `Page.react.js` defines the entry point `Page` component of the module. All actions and texts are passed in by props to `Page`.
