@@ -19,8 +19,9 @@
 - For some reason, dead code removal for production must be disabled, otherwise tests broke build.
 
 ## Flexbox
-- https://css-tricks.com/snippets/css/a-guide-to-flexbox
 - http://moduscreate.com/react-native-layout-system
+- http://moduscreate.com/aligning-children-using-flexbox-in-react-native/
+- https://css-tricks.com/snippets/css/a-guide-to-flexbox
 
 ## Links
 - https://react.parts/native
