@@ -8,6 +8,7 @@
 * https://github.com/cezary/react-progress (Youtube style slim progress bar for React)
 * https://github.com/yuanyan/halogen (Loaders)
 * http://brigade.github.io/react-waypoint
+* https://github.com/erikras/redux-form
 
 To consider. Feel free to add yours.
 * https://github.com/KyleAMathews/typography.js
