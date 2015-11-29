@@ -37,5 +37,14 @@ Check React Art, it's awesome. We can animate SVG easily via Animated. React Mot
 - http://browniefed.com
 - spring, decay animation explained https://code.facebook.com/posts/234067533455773/introducing-pop-the-animation-engine-behind-paper/
 
+## How to install react-native-fbsdk
+It can be tricky, but following instalation steps carefully helps :-)
+- https://github.com/facebook/react-native-fbsdk#option-using-the-provided-xcode-projects
+- https://developers.facebook.com/docs/ios/getting-started
+- 6. Connect Application Delegate, paste first snippet right before return YES, second anywhere.
+- remember to set target to 9.0 and all recommended plist values
+- https://github.com/facebook/react-native/issues/1563
+- http://facebook.github.io/react-native/docs/linking-libraries-ios.html with step 3 as well
+
 ## Tips
 - Is animation super slow? Check simulator - debug - slow animation toggle ;)
