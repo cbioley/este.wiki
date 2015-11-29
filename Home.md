@@ -6,9 +6,10 @@
 * [Using Google Closure Compiler](https://github.com/este/este/wiki/Using-Google-Closure-Compiler)
 * [Overview Of Este Architecture](https://github.com/este/este/wiki/Overview-Of-Este-Architecture)
 
-## Recommendations and Tips
+## Tips
 
 * [Recommended React Components](https://github.com/este/este/wiki/Recommended-React-Components)
+* [Recommended Atom.io Settings](https://github.com/este/este/wiki/Recommended-Atom.io-Settings)
 * [Recommended Sublime Text 3 Settings](https://github.com/este/este/wiki/Recommended-Sublime-Text-3-settings)
 * [Useful links](https://github.com/este/este/wiki/Useful-links)
 * [Useful Node Modules](https://github.com/este/este/wiki/Useful-Node-Modules)
