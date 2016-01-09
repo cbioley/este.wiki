@@ -26,6 +26,7 @@
 - https://chriswrightdesign.com/experiments/using-flexbox-today/
 
 ## Links
+- https://github.com/zalmoxisus/remote-redux-devtools
 - https://react.parts/native
 - https://medium.com/@dabit3/adding-custom-fonts-to-react-native-b266b41bff7f
 - https://github.com/alucic/react-native-cheat-sheet (how to add custom font etc.)
