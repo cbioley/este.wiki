@@ -34,7 +34,9 @@
 - http://www.mattzabriskie.com/blog/adventures-with-react-native
 
 ## Graphics and Animation
-Check React Art, it's awesome. We can animate SVG easily via Animated. React Motion is pretty tricky.
+- https://github.com/oblador/react-native-vector-icons
+
+Check React Art, it's awesome. We can animate SVG easily via Animated.
 - http://browniefed.com/blog/2015/05/03/getting-react-art-running-on-react-native/
 - http://browniefed.com
 - spring, decay animation explained https://code.facebook.com/posts/234067533455773/introducing-pop-the-animation-engine-behind-paper/
