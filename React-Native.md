@@ -36,6 +36,7 @@
 
 ## Graphics and Animation
 - https://github.com/oblador/react-native-vector-icons
+- https://github.com/oblador/react-native-animatable
 
 Check React Art, it's awesome. We can animate SVG easily via Animated.
 - http://browniefed.com/blog/2015/05/03/getting-react-art-running-on-react-native/
