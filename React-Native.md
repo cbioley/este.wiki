@@ -32,6 +32,7 @@
 - https://github.com/alucic/react-native-cheat-sheet (how to add custom font etc.)
 - https://medium.com/the-exponent-log/react-native-meets-async-functions-3e6f81111173#.u16t40jsg
 - http://www.mattzabriskie.com/blog/adventures-with-react-native
+- https://medium.com/@tomgoldenberg/10-things-we-learned-while-building-a-react-native-app-44e22f1c06f
 
 ## Graphics and Animation
 - https://github.com/oblador/react-native-vector-icons
