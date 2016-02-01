@@ -5,6 +5,7 @@
 * [React Native](https://github.com/este/este/wiki/React-Native)
 * [Using Google Closure Compiler](https://github.com/este/este/wiki/Using-Google-Closure-Compiler)
 * [Overview Of Este Architecture](https://github.com/este/este/wiki/Overview-Of-Este-Architecture)
+* [Bootstrap Integration](https://github.com/este/este/wiki/Bootstrap-Integration)
 
 ## Tips
 
