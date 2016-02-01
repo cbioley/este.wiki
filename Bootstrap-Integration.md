@@ -1,5 +1,3 @@
-# Bootstrap integration 
-
 There are - like always with computer science - multiple ways to integrate Bootstrap in your project.
 
 The easiest one probably being by referencing both needed resources:
