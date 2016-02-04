@@ -49,7 +49,7 @@ Now we need to tell Webpack to include `bootstrap-loader` in the build process. 
         'bootstrap-loader',
         path.join(constants.SRC_DIR, 'browser/main.js')
       ] : [
-        'bootstrap-loader',
+        'bootstrap-loader/extractStyles',
         path.join(constants.SRC_DIR, 'browser/main.js')
       ]
     },
