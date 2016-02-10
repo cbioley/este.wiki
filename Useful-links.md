@@ -10,6 +10,7 @@ Others
 - http://fr.umio.us/why-ramda/
 - http://fr.umio.us/the-philosophy-of-ramda/
 - http://blog.jenkster.com/2015/12/which-programming-languages-are-functional.html
+- https://medium.com/@puppybits/the-revolution-of-pure-views-aed339db7da4
 
 STREAM PROCESSING, EVENT SOURCING, REACTIVE, CEP… AND MAKING SENSE OF IT ALL
 - http://blog.confluent.io/2015/01/29/making-sense-of-stream-processing/
