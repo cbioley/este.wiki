@@ -25,6 +25,9 @@
 - https://css-tricks.com/snippets/css/a-guide-to-flexbox
 - https://chriswrightdesign.com/experiments/using-flexbox-today/
 
+## Usefulness
+- https://github.com/aerofs/react-native-auto-updater
+
 ## Links
 - https://github.com/zalmoxisus/remote-redux-devtools
 - https://react.parts/native
