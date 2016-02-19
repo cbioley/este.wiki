@@ -66,7 +66,7 @@ Create a `.bootstraprc` file at the root directory. The file can be written in Y
 
 All file options are described [here](https://github.com/shakacode/bootstrap-loader#common-options-for-bootstrap-3-and-4).
 
-You will probably need to remove the npm package `normalize.css` and the line importing it in `browser/app/App.styl` if you keep `normalize` to `true` in `.bootstraprc`.
+You will probably need to remove the npm package `normalize.css` and the line importing it in `browser/app/App.scss` if you keep `normalize` to `true` in `.bootstraprc`.
 
 Depending on what configuration you set, you may need to include jQuery.
 
