@@ -24,7 +24,7 @@ Functional stuff
 Other
 
 - https://leanpub.com/setting-up-es6/
-- https://docs.google.com/presentation/d/1AgT9PjGSe7IIZwtzyxD_NxTR1Lnf7-ScUd_ozwDDtpk/edit?usp=sharing
+- [Functional programming in JavaScript](https://docs.google.com/presentation/d/1AgT9PjGSe7IIZwtzyxD_NxTR1Lnf7-ScUd_ozwDDtpk/edit?usp=sharing)
 - http://www.html5rocks.com/en/tutorials/es6/promises
 - http://blog.confluent.io/2015/01/29/making-sense-of-stream-processing/
 - http://blog.ploeh.dk/2010/02/03/ServiceLocatorisanAnti-Pattern/
