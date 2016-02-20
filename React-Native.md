@@ -29,6 +29,7 @@
 - https://github.com/aerofs/react-native-auto-updater
 
 ## Links
+- https://medium.com/@dabit3/react-native-navigator-navigating-like-a-pro-in-react-native-3cb1b6dc1e30#.o0ciz65hz
 - https://github.com/zalmoxisus/remote-redux-devtools
 - https://react.parts/native
 - https://medium.com/@dabit3/adding-custom-fonts-to-react-native-b266b41bff7f
