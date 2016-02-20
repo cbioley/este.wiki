@@ -3,6 +3,10 @@ JavaScript books worth reading
 - https://leanpub.com/javascriptallongesix
 - https://github.com/DrBoolean/mostly-adequate-guide
 
+Slides and talks
+- https://presentate.com/rtfeldman/talks/shipping-a-production-web-app-in-elm
+- https://vimeo.com/113588389
+
 Others
 - https://leanpub.com/setting-up-es6/
 - https://docs.google.com/presentation/d/1AgT9PjGSe7IIZwtzyxD_NxTR1Lnf7-ScUd_ozwDDtpk/edit?usp=sharing
