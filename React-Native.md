@@ -19,7 +19,10 @@
 - For some reason, dead code removal for production must be disabled, otherwise tests broke build.
 
 ## Flexbox
-- http://flexboxfroggy.com
+- Learning flexbox is fun!
+   - http://flexboxfroggy.com
+   - http://flexboxin5.com 
+   - http://www.flexboxdefense.com/
 - http://moduscreate.com/react-native-layout-system
 - http://moduscreate.com/aligning-children-using-flexbox-in-react-native/
 - https://css-tricks.com/snippets/css/a-guide-to-flexbox
