@@ -31,7 +31,7 @@ npm install bootstrap-sass --save
 # or Bootstrap 4
 npm install twbs/bootstrap#v4.0.0-alpha.2 --save
 
-# Other loaders are already configured in our Este's project, w00t!
+# Other loaders are already configured in our Este project, w00t!
 ```
 
 ## Configuration
