@@ -29,7 +29,7 @@ npm install bootstrap-loader resolve-url-loader --save
 npm install bootstrap-sass --save
 
 # or Bootstrap 4
-npm install twbs/bootstrap#v4.0.0-alpha.2 --save
+npm install bootstrap@4.0.0-alpha.2 --save
 
 # Other loaders are already configured in our Este project, w00t!
 ```
