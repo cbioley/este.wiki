@@ -39,7 +39,7 @@ CMD ["start"]
 
 ## package.json
 
-At the time of this writing, there is no npm `start` script in `package.json` (which is the command the Docker container will execute once run).
+At the time of this writing, there is no npm `start` script in `package.json`. If you don't like it, you are free to use whatever you like as long as you keep your Dockerfile in sync.
 
 Add a `start` script in your `package.json`:
 
