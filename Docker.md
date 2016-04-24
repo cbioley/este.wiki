@@ -2,9 +2,11 @@ Have you ever wondered how to run your Este application in a Docker container? W
 
 ## Dockerfile
 
-First, create a Dockerfile at the root of your app which might look like this one (initially written by @stephengfriend). You may notice that we are using Alpine Linux in order to keep the image size small.
+First, create a Dockerfile at the root of your app which might look like this one. You may notice that we are using Alpine Linux in order to keep the image size small.
 
 ```Dockerfile
+
+# (initially written by @stephengfriend)
 
 # https://github.com/mhart/alpine-node
 FROM mhart/alpine-node:5.11.0
