@@ -52,7 +52,7 @@ Add a `start` script in your `package.json`:
     "build": "gulp build",
     "install": "gulp fix-react-native",
     "postinstall": "gulp native && gulp build --production",
-    "▼": "Add the line below...",
+    "▼ ▼ ▼": "Add the line below...",
     "start": "node ./src/server", 
     "test": "gulp test"
   },
