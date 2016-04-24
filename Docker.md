@@ -39,7 +39,7 @@ CMD ["start"]
 
 ## package.json
 
-At the time of this writing, there is no npm `start` script in `package.json`. If you don't like it, you are free to use whatever you like as long as you keep your Dockerfile in sync.
+At the time of this writing, there is no npm `start` script in `package.json` (You're not committed to use `start` if you don't like it. You are free to use whatever you like as long as you keep your Dockerfile in sync.)
 
 Add a `start` script in your `package.json`:
 
