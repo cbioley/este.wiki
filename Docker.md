@@ -1,4 +1,4 @@
-Have you ever wondered how you could run your Este application in Docker? Well, look no further.
+Have you ever wondered how to run your Este application in a Docker container? Well, look no further.
 
 The required steps are really easy.
 
