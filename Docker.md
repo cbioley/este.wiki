@@ -60,4 +60,4 @@ Add a `start` script in your `package.json`:
 }
 ```
 
-That's it! 🤘🏻
+That's it. You can now build your Docker image 🤘🏻
