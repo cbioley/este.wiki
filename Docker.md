@@ -4,7 +4,7 @@ The required steps are really easy.
 
 ## Dockerfile
 
-First, create a Dockerfile that looks like this one (initially written by @stephengfriend). You may notice that we are using Alpine Linux in order to get a really small image.
+First, create a Dockerfile that looks like this one (initially written by @stephengfriend). You may notice that we are using Alpine Linux in order to keep the image size small.
 
 ```Dockerfile
 
